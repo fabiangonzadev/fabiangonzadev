@@ -1,16 +1,14 @@
 [![Fabian Gonza, Software Engineering Lead. AEM Cloud, full-stack development and web performance.](assets/profile-banner.png)](https://fabiangonza.dev/en/)
 
-I’m **Fabian Gonza**, a Software Engineering Lead based in Buenos Aires. I lead the AEM work for **Activia US and Canada** at Baufest on Danone’s global program. I build reusable components and templates, improve accessibility and performance, and help distributed teams ship and maintain websites.
+I’m **Fabian Gonza**, a Software Engineering Lead based in Buenos Aires. I build reusable components and templates, improve accessibility and performance, and help distributed teams ship and maintain websites.
 
 **[Portfolio](https://fabiangonza.dev/en/) · [About me](https://fabiangonza.dev/en/about/) · [LinkedIn](https://www.linkedin.com/in/fabiangonzalezdev/) · [My apps](https://fabiangonza.dev/en/apps/)**
 
-## Selected engineering work
-
-[![Activia US public website.](assets/activia-us.jpg)](https://fabiangonza.dev/en/projects/activia-us/)
+## Engineering work
 
 | Project | My role |
 | --- | --- |
-| [Activia US](https://fabiangonza.dev/en/projects/activia-us/) and [Activia Canada](https://fabiangonza.dev/en/projects/activia-canada/) | Lead AEM Cloud delivery, from architecture and reusable components to publishing and frontend pipelines. |
+| AEM Lead | Lead AEM Cloud delivery, from architecture and reusable components to publishing and frontend pipelines. |
 | [JennAir · Whirlpool](https://fabiangonza.dev/en/projects/jennair/) | Built AEM components with React and Java, and worked on Workfront Fusion and API integrations. |
 | [Profuturo Mexico](https://fabiangonza.dev/en/projects/profuturo/) | Developed AEM frontend components with a focus on accessibility, performance and maintainability. |
 | [Keysight](https://fabiangonza.dev/en/projects/keysight/) and [QuidelOrtho](https://fabiangonza.dev/en/projects/quidelortho/) | Developed and maintained AEM experiences as part of DEPT®. |
